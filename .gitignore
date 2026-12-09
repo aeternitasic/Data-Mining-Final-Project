@@ -1,0 +1,14 @@
+/.venv/
+/data/
+/.redis/
+/runs/
+/smoke/
+/report/
+/qlib_repo/
+/.vscode/
+/.env
+/.env.*
+__pycache__/
+*.py[cod]
+*.log
+*.pkl

@@ -1,0 +1,11 @@
+﻿experiment,train_min,eval_min,peak_commit_gb,min_avail_ram_gb
+ridge_alpha158,4.1,1.2,16.28,1.24
+lightgbm_alpha158,4.1,1.1,17.21,0.97
+gru_alpha158,18.2,1.4,15.72,5.48
+tcn_alpha158,29.5,1.3,15.14,4.92
+transformer_alpha158,30.6,1.3,18.97,5.07
+ridge_alpha360,11.1,1.1,20.92,0.06
+lightgbm_alpha360,11.1,1.1,22.18,0.05
+gru_alpha360,16.5,1.1,22.96,0.0
+tcn_alpha360,51.0,1.1,26.71,0.99
+transformer_alpha360,263.5,1.2,35.7,0.12

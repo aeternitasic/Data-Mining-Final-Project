@@ -1,0 +1,11 @@
+,,risk
+excess_return_without_cost,mean,2.0598572099822765e-05
+excess_return_without_cost,std,0.00465151027980596
+excess_return_without_cost,annualized_return,0.004902460159757818
+excess_return_without_cost,information_ratio,0.06831744399055095
+excess_return_without_cost,max_drawdown,-0.16676776284710668
+excess_return_with_cost,mean,-0.0001415790081745876
+excess_return_with_cost,std,0.004653772612248138
+excess_return_with_cost,annualized_return,-0.03369580394555185
+excess_return_with_cost,information_ratio,-0.46933418122118215
+excess_return_with_cost,max_drawdown,-0.24028199513422083

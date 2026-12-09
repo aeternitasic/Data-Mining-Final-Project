@@ -1,0 +1,192 @@
+{
+  "ridge_alpha158": {
+    "sha256": "cdd430f9a0c86a6f8b108df2fc3e6eeb063e8f7fc38e1b801086abbadd32f59c",
+    "profile": "formal",
+    "model": {
+      "class": "RidgeLSQR",
+      "module_path": "ridge_lsqr",
+      "kwargs": {
+        "alpha": 1.0,
+        "fit_intercept": false,
+        "include_valid": false
+      }
+    },
+    "agent": "make_configs.py v2"
+  },
+  "lightgbm_alpha158": {
+    "sha256": "bb2355b450b6f7e23af9353dd52e3e50516bccce2ba5b836c3515587d6b8550d",
+    "profile": "formal",
+    "model": {
+      "class": "LGBModel",
+      "module_path": "qlib.contrib.model.gbdt",
+      "kwargs": {
+        "loss": "mse",
+        "colsample_bytree": 0.8879,
+        "learning_rate": 0.2,
+        "subsample": 0.8789,
+        "lambda_l1": 205.6999,
+        "lambda_l2": 580.9768,
+        "max_depth": 8,
+        "num_leaves": 210,
+        "num_threads": 8
+      }
+    },
+    "agent": "make_configs.py v2"
+  },
+  "gru_alpha158": {
+    "sha256": "9014f628c3c10ad0e496ae5721b999b4aa521311b183d6f875da3d1c6c30dd45",
+    "profile": "formal",
+    "model": {
+      "class": "GRU",
+      "module_path": "qlib.contrib.model.pytorch_gru_ts",
+      "kwargs": {
+        "d_feat": 20,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.0,
+        "n_epochs": 200,
+        "lr": 0.0002,
+        "early_stop": 10,
+        "batch_size": 800,
+        "metric": "loss",
+        "loss": "mse",
+        "n_jobs": 0,
+        "GPU": 0
+      }
+    },
+    "agent": "make_configs.py v2"
+  },
+  "tcn_alpha158": {
+    "sha256": "cc64ebb4cc2a52f407e88916aa66a6a8144e9a69db4f67debb96f9e9373f5ff6",
+    "profile": "formal",
+    "model": {
+      "class": "TCN",
+      "module_path": "qlib.contrib.model.pytorch_tcn_ts",
+      "kwargs": {
+        "d_feat": 20,
+        "num_layers": 5,
+        "n_chans": 32,
+        "kernel_size": 7,
+        "dropout": 0.5,
+        "n_epochs": 200,
+        "lr": 0.0001,
+        "early_stop": 20,
+        "batch_size": 2000,
+        "metric": "loss",
+        "loss": "mse",
+        "optimizer": "adam",
+        "n_jobs": 0,
+        "GPU": 0
+      }
+    },
+    "agent": "make_configs.py v2"
+  },
+  "transformer_alpha158": {
+    "sha256": "4572fbbfb8691c0556e39c4124ba8db79d9121bd18fec0dc672f754efc429bd3",
+    "profile": "formal",
+    "model": {
+      "class": "TransformerModel",
+      "module_path": "qlib.contrib.model.pytorch_transformer_ts",
+      "kwargs": {
+        "seed": 0,
+        "n_jobs": 0,
+        "batch_size": 4096
+      }
+    },
+    "agent": "make_configs.py v2"
+  },
+  "ridge_alpha360": {
+    "sha256": "ed30a01231aa842ea94993d9df4c82ac1685c49d081a93a1be29f42f2320483a",
+    "profile": "formal",
+    "model": {
+      "class": "RidgeLSQR",
+      "module_path": "ridge_lsqr",
+      "kwargs": {
+        "alpha": 1.0,
+        "fit_intercept": false,
+        "include_valid": false
+      }
+    },
+    "agent": "make_configs.py v2"
+  },
+  "lightgbm_alpha360": {
+    "sha256": "da0bab090d65af7f04527857c8b805fa4d650b235f159f730749b46de98e2a7c",
+    "profile": "formal",
+    "model": {
+      "class": "LGBModel",
+      "module_path": "qlib.contrib.model.gbdt",
+      "kwargs": {
+        "loss": "mse",
+        "colsample_bytree": 0.8879,
+        "learning_rate": 0.0421,
+        "subsample": 0.8789,
+        "lambda_l1": 205.6999,
+        "lambda_l2": 580.9768,
+        "max_depth": 8,
+        "num_leaves": 210,
+        "num_threads": 8
+      }
+    },
+    "agent": "make_configs.py v2"
+  },
+  "gru_alpha360": {
+    "sha256": "0fd546b9f685a895e7dff79c1874dafd7486d66a89e03043027c3dd2d0afebd5",
+    "profile": "formal",
+    "model": {
+      "class": "GRU",
+      "module_path": "qlib.contrib.model.pytorch_gru",
+      "kwargs": {
+        "d_feat": 6,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "dropout": 0.0,
+        "n_epochs": 200,
+        "lr": 0.001,
+        "early_stop": 20,
+        "batch_size": 800,
+        "metric": "loss",
+        "loss": "mse",
+        "GPU": 0
+      }
+    },
+    "agent": "make_configs.py v2"
+  },
+  "tcn_alpha360": {
+    "sha256": "204f9532f45b57f55b9906f2bd3d9de594e57779dc73a0f2edf9583973d1fc03",
+    "profile": "formal",
+    "model": {
+      "class": "TCN",
+      "module_path": "qlib.contrib.model.pytorch_tcn",
+      "kwargs": {
+        "d_feat": 6,
+        "num_layers": 5,
+        "n_chans": 128,
+        "kernel_size": 3,
+        "dropout": 0.5,
+        "n_epochs": 200,
+        "lr": 0.001,
+        "early_stop": 20,
+        "batch_size": 2000,
+        "metric": "loss",
+        "loss": "mse",
+        "optimizer": "adam",
+        "GPU": 0
+      }
+    },
+    "agent": "make_configs.py v2"
+  },
+  "transformer_alpha360": {
+    "sha256": "25aaf928d0a0be216e1b989b1edbd9f5b0ca8ad53a239b02c0b15837a7c0e648",
+    "profile": "formal",
+    "model": {
+      "class": "TransformerModel",
+      "module_path": "qlib.contrib.model.pytorch_transformer",
+      "kwargs": {
+        "d_feat": 6,
+        "seed": 0,
+        "batch_size": 4096
+      }
+    },
+    "agent": "make_configs.py v2"
+  }
+}
